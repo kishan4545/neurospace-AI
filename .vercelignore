@@ -1,0 +1,27 @@
+# Never upload local credentials or Vercel session state
+.env
+.env.*
+!.env.example
+.vercel
+
+# Dependencies and local build output
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+
+# Local logs and verification artifacts
+*.log
+.smoke-shots
+.final-shots
+smoke-test.mjs
+mobile-check.mjs
+diag.mjs
+final-check.mjs
+responsive-check.mjs
+neurascope-smoke.mjs
+.neura-shots
+
+# Git metadata
+.git

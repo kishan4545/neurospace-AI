@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Next.js / build output
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor / OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local verification artifacts
+.smoke-shots/
+.final-shots/
+smoke-test.mjs
+mobile-check.mjs
+diag.mjs
+final-check.mjs
+responsive-check.mjs
+neurascope-smoke.mjs
+.neura-shots/
+.vercel
+.env*
